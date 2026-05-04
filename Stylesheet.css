@@ -1,57 +1,103 @@
-body{
-    background-color: #F9E0D9;
-    font-family: Jetbrains Mono;
-    display:flex;
-    flex-direction: column;
-    align-items:center ;
+html, body {
     background-color: #F7E1D7;
-   
+    height: 100%;
+    margin: 0;
+    padding: 0;
 }
 
-#head{
- padding-top:50px;
- font-weight: 100;
- font-size: 70px;
- height: 100px;
- width: 900px;
- font-weight: 500;
- color: #4F517D;
+#whole {
+    font-family: "JetBrains Mono", monospace;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    box-sizing: border-box;
 }
 
-#mid{
-     padding-top:60px;
-    font-size: 50px;
+#head {
+    padding-top: 50px;
+    font-size: clamp(2.4rem, 7vw, 70px);
+    width: min(60%, 900px);
+    font-weight: 500;
+    color: #4F517D;
+    text-align: center;
+    line-height: 1.1;
+    box-sizing: border-box;
+}
+
+#mid {
+    padding-top: 60px;
+    font-size: clamp(1.8rem, 5vw, 50px);
     color: #754F5B;
-
     font-weight: 400;
+    text-align: center;
+    line-height: 1.2;
+    box-sizing: border-box;
 }
 
-#ltext{
-     padding-top:50px;
+#ltext {
+    padding-top: 50px;
     color: #B26E63;
     font-weight: 300;
-    font-size: 30px;
+    font-size: clamp(1rem, 3.2vw, 30px);
     padding-bottom: 20px;
-
+    text-align: center;
+    line-height: 1.4;
+    box-sizing: border-box;
+    max-width: 90%;
 }
 
-#arr{
-    font-family: Jetbrains Mono;
+#arr {
+    font-family: "JetBrains Mono", monospace;
     font-weight: 500;
-    font-size: 20px;
+    font-size: clamp(14px, 2.5vw, 20px);
     transform: rotate(90deg);
 }
 
-#box{
+#box {
     border-radius: 50px;
     font-weight: 500;
-    font-size: 28px;
-    font-family: Jetbrains Mono;
+    font-size: clamp(1rem, 3vw, 28px);
+    font-family: "JetBrains Mono", monospace;
     margin-top: 30px;
-    color:#6D2E46 ;
+    color: #6D2E46;
     text-align: center;
     background-color: #D5B9B2;
-    width: 200px;
+    width: min(200px, 80vw);
     height: 70px;
+    border: none;
+    box-sizing: border-box;
+}
+
+/* Mobile tuning */
+@media (max-width: 600px) {
+    #whole {
+        justify-content: flex-start;
+        padding-top: 32px;
+    }
+
+    #head {
+        padding-top: 20px;
+        width: 100%;
+    }
+
+    #mid {
+        padding-top: 28px;
+    }
+
+    #ltext {
+        padding-top: 24px;
+        padding-bottom: 12px;
+    }
+
+    #box {
+        width: 80vw;
+        max-width: 280px;
+        height: 60px;
+        margin-top: 24px;
+    }
 }
 
