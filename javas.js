@@ -73,21 +73,23 @@ const ideas = [
 ];
 
 let but=document.getElementById("box");
-let bdy=document.querySelector("body");
+let bdy=document.querySelector("#whole");
 let d=document.createElement("div");
-d.style.fontSize="20px";
-d.style.backgroundColor= "#D5B9B2";
-d.style.height="200px";
-d.style.width="950px";
-d.style.display="flex";
-d.style.flexDirection="column";
-d.style.justifyContent="center";
-d.style.alignItems="center";
-d.style.textAlign="center";
-d.style.marginTop="30px";
-d.style.borderRadius="20px";
-d.style.fontFamily="Jetbrains Mono";
-d.style.padding="5px";
+d.style.fontSize = "clamp(14px, 3vw, 20px)";
+d.style.backgroundColor = "#D5B9B2";
+d.style.minHeight = "200px";
+d.style.width = "90%";
+d.style.maxWidth = "950px";
+d.style.display = "flex";
+d.style.flexDirection = "column";
+d.style.justifyContent = "center";
+d.style.alignItems = "center";
+d.style.textAlign = "center";
+d.style.marginTop = "30px";
+d.style.borderRadius = "20px";
+d.style.fontFamily = "JetBrains Mono, monospace";
+d.style.padding = "10px";
+d.style.boxSizing = "border-box";
 
 var count=0;
 function ideacreator(){
